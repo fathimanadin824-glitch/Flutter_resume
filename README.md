@@ -21,17 +21,6 @@ A mobile resume application developed using **Flutter and Dart** with Firebase i
 | Material Design | User interface |
 | Git & GitHub | Version control |
 
-## 📱 Screenshots
-
-Add your actual application screenshots here.
-
-```text
-screenshots/
-├── login_screen.png
-├── home_screen.png
-├── profile_screen.png
-└── skills_screen.png
-```
 
 ## 📂 Project Structure
 
